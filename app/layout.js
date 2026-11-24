@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "QR-CODE",
+  title: "TabNews - Em Construção",
 };
 
 export default function RootLayout({ children }) {

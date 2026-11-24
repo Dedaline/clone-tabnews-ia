@@ -5,33 +5,43 @@ body {
 }
 
 body {
-  background-color: #e8c4a8;
-  min-height: 100vh;
+  background-color: #f6f8fa;
+  color: #24292f;
   min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.rosa {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  width: min(80vw, 80vh);
-  transform: translate(-50%, -50%);
-  opacity: 0.35;
-  z-index: 0;
+main {
+  max-width: 640px;
+  margin: 0 24px;
+  text-align: center;
 }
 
 h1 {
-  position: relative;
-  z-index: 1;
-  margin: 0 24px;
-  color: #c8102e;
-  font-size: clamp(2rem, 7vw, 6rem);
-  text-transform: uppercase;
-  text-align: center;
-  line-height: 1.2;
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+.frase {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: 0 0 32px;
+}
+
+.total {
+  font-size: 1.1rem;
+  margin: 0 0 24px;
+}
+
+.total strong {
+  font-size: 2rem;
+  display: block;
+}
+
+a {
+  color: #0969da;
+  font-weight: bold;
 }
