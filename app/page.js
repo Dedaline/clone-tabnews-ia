@@ -11,10 +11,10 @@ const TIMEOUT_API_MS = 3000;
 
 async function buscarTotalDeConteudos() {
   try {
-    const resposta = await fetch(
-      `${SITE_OFICIAL}/api/v1/contents?per_page=1`,
-      { cache: "no-store", signal: AbortSignal.timeout(TIMEOUT_API_MS) },
-    );
+    const resposta = await fetch(`${SITE_OFICIAL}/api/v1/contents?per_page=1`, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(TIMEOUT_API_MS),
+    });
     if (!resposta.ok) return null;
     const total = Number(resposta.headers.get("x-pagination-total-rows"));
     return Number.isFinite(total) ? total : null;
